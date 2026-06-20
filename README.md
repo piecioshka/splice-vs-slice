@@ -20,3 +20,7 @@ test("with one arg", (assert) => {
 ```
 
 More examples are in [test.js](https://github.com/piecioshka/splice-vs-slice/blob/master/test.js) file.
+
+## License
+
+[The MIT License](http://piecioshka.mit-license.org) @ 2026
